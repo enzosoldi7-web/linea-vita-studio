@@ -1,0 +1,6 @@
+{
+  "name": "LineaVita Studio",
+  "description": "Gestionale tecnico per installazione linee vita Rothoblaas con anagrafica clienti, commesse, progettazione tetti e falde 2D/3D, computo preventivi automatico e fascicolo documentale di cantiere.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

@@ -1,0 +1,1371 @@
+{
+  "clients": [
+    {
+      "id": "cli-1",
+      "name": "Costruzioni Alpine S.r.l.",
+      "type": "Azienda",
+      "vatNumber": "IT02849120214",
+      "taxCode": "02849120214",
+      "address": "Via dell’Artigianato 18",
+      "city": "Bolzano (BZ)",
+      "pec": "costruzionialpine@pec.it",
+      "sdiCode": "M5UXCR1",
+      "contactName": "Ing. Marco Gruber",
+      "phone": "+39 0471 904210",
+      "email": "ufficio.tecnico@costruzionialpine.it",
+      "notes": "Impresa generale attiva su coperture in legno lamellare e capannoni.",
+      "createdAt": "2026-09-14"
+    },
+    {
+      "id": "cli-2",
+      "name": "Condominio Residenza Parco Nord",
+      "type": "Condominio",
+      "vatNumber": "",
+      "taxCode": "97643210158",
+      "address": "Viale Fulvio Testi 112",
+      "city": "Milano (MI)",
+      "pec": "amministrazioneparconord@pec.it",
+      "sdiCode": "0000000",
+      "contactName": "Rag. Elena Bellini (Amm.re)",
+      "phone": "+39 02 6478921",
+      "email": "studio.bellini@gestionicondomini.it",
+      "notes": "Accesso copertura tramite botola condominiale vano scala B.",
+      "createdAt": "2026-10-03"
+    },
+    {
+      "id": "cli-3",
+      "name": "Logistica Valpadana S.p.A.",
+      "type": "Azienda",
+      "vatNumber": "IT04198230239",
+      "taxCode": "04198230239",
+      "address": "Zona Industriale Interporto 7",
+      "city": "Verona (VR)",
+      "pec": "logistica.valpadana@legalmail.it",
+      "sdiCode": "SUBM70N",
+      "contactName": "Geom. Davide Ferraro",
+      "phone": "+39 045 8621400",
+      "email": "manutenzione@logisticavalpadana.it",
+      "notes": "Copertura fotovoltaica in lamiera grecata, richieste 2 linee parallele.",
+      "createdAt": "2026-10-22"
+    }
+  ],
+  "jobs": [
+    {
+      "id": "job-1",
+      "code": "COM-2026-014",
+      "clientId": "cli-1",
+      "title": "Villa Bifamiliare San Paolo — Copertura in Legno",
+      "siteAddress": "Via Mendola 44",
+      "siteCity": "Appiano sulla Strada del Vino (BZ)",
+      "status": "Collaudato",
+      "substrate": "Legno",
+      "insulationThicknessMm": 140,
+      "roofCover": "Tegole / Coppi",
+      "dueDate": "2026-11-18",
+      "nextInspectionDate": "2027-11-18",
+      "createdAt": "2026-10-08",
+      "roofProject": {
+        "preset": "capanna",
+        "width": 16,
+        "depth": 11,
+        "eaveHeight": 6.4,
+        "pitchDeg": 22,
+        "ridgeDirection": "x",
+        "polygon": [
+          {
+            "x": -8,
+            "z": -5.5
+          },
+          {
+            "x": 8,
+            "z": -5.5
+          },
+          {
+            "x": 8,
+            "z": 5.5
+          },
+          {
+            "x": -8,
+            "z": 5.5
+          }
+        ],
+        "accessPoint": {
+          "x": -6.2,
+          "z": 3.8
+        },
+        "lifelines": [
+          {
+            "id": "ll-1",
+            "name": "LV-01 Colmo Principale",
+            "series": "PATROL",
+            "supportCode": "TOWER400",
+            "absorberMode": "double",
+            "maxUsers": 2,
+            "maxSpanMeters": 15,
+            "points": [
+              {
+                "x": -6.8,
+                "z": 0
+              },
+              {
+                "x": 6.8,
+                "z": 0
+              }
+            ]
+          }
+        ],
+        "anchors": [
+          {
+            "id": "anc-1",
+            "label": "A-01",
+            "productCode": "HOOKEVO",
+            "x": -6.2,
+            "z": 2.6,
+            "purpose": "Accesso"
+          },
+          {
+            "id": "anc-2",
+            "label": "A-02",
+            "productCode": "HOOKEVO",
+            "x": -6.2,
+            "z": -2.6,
+            "purpose": "Antipendolo"
+          },
+          {
+            "id": "anc-3",
+            "label": "A-03",
+            "productCode": "HOOKEVO",
+            "x": 6.2,
+            "z": 2.6,
+            "purpose": "Antipendolo"
+          },
+          {
+            "id": "anc-4",
+            "label": "A-04",
+            "productCode": "HOOKEVO",
+            "x": 6.2,
+            "z": -2.6,
+            "purpose": "Antipendolo"
+          }
+        ],
+        "notes": "Fissaggio su arcarecci in legno lamellare GL24h con isolamento 140 mm in fibra di legno."
+      },
+      "quote": {
+        "quoteNumber": "PRV-2026-041",
+        "date": "2026-10-10",
+        "validUntil": "2026-11-10",
+        "status": "Accettato",
+        "discountPct": 5,
+        "vatPct": 10,
+        "items": [
+          {
+            "id": "qitem-1-CABLE8",
+            "code": "CABLE8",
+            "description": "CABLE Ø8 — Fune Inox AISI 316 (7x7 / 7x19)",
+            "category": "Materiale Rothoblaas",
+            "unit": "m",
+            "quantity": 15,
+            "unitPrice": 9.8,
+            "source": "auto"
+          },
+          {
+            "id": "qitem-2-SPEAREVO",
+            "code": "SPEAREVO",
+            "description": "SPEAREVO — Assorbitore e Tensionatore a Molla",
+            "category": "Materiale Rothoblaas",
+            "unit": "pz",
+            "quantity": 2,
+            "unitPrice": 248,
+            "source": "auto"
+          },
+          {
+            "id": "qitem-3-TOWER400",
+            "code": "TOWER400",
+            "description": "TOWER 400 — Paletto Strutturale H 400 mm",
+            "category": "Materiale Rothoblaas",
+            "unit": "pz",
+            "quantity": 2,
+            "unitPrice": 118,
+            "source": "auto"
+          },
+          {
+            "id": "qitem-4-SLIDE2",
+            "code": "SLIDE2",
+            "description": "SLIDE 2 — Navetta Scorrevole Aprifila Inox",
+            "category": "Materiale Rothoblaas",
+            "unit": "pz",
+            "quantity": 2,
+            "unitPrice": 138,
+            "source": "auto"
+          },
+          {
+            "id": "qitem-5-HOOKEVO",
+            "code": "HOOKEVO",
+            "description": "HOOK EVO — Ancoraggio Sottotegola per Tetti Inclinati",
+            "category": "Materiale Rothoblaas",
+            "unit": "pz",
+            "quantity": 4,
+            "unitPrice": 52,
+            "source": "auto"
+          },
+          {
+            "id": "qitem-6-KIT_VITI_LEGNO",
+            "code": "KIT_VITI_LEGNO",
+            "description": "KIT VITI STRUTTURALI HBS/VGZ — Fissaggio su Legno (8 pz)",
+            "category": "Fissaggi & Tenuta",
+            "unit": "kit",
+            "quantity": 6,
+            "unitPrice": 19.5,
+            "source": "auto"
+          },
+          {
+            "id": "qitem-7-MULTIPLATE",
+            "code": "MULTIPLATE",
+            "description": "MULTIPLATE — Contropiastra Ripartizione Legno/X-LAM",
+            "category": "Fissaggi & Tenuta",
+            "unit": "pz",
+            "quantity": 2,
+            "unitPrice": 32,
+            "source": "auto"
+          },
+          {
+            "id": "qitem-8-CARTELLO_UNI",
+            "code": "CARTELLO_UNI",
+            "description": "CARTELLO IDENTIFICATIVO IMPIANTO (UNI 11578)",
+            "category": "Materiale Rothoblaas",
+            "unit": "pz",
+            "quantity": 1,
+            "unitPrice": 32,
+            "source": "auto"
+          },
+          {
+            "id": "qitem-9-SRV-ETC",
+            "code": "SRV-ETC",
+            "description": "Progettazione Esecutiva, Relazione di Calcolo ed Elaborato Tecnico Copertura (ETC)",
+            "category": "Manodopera & Servizi",
+            "unit": "a corpo",
+            "quantity": 1,
+            "unitPrice": 450,
+            "source": "auto"
+          },
+          {
+            "id": "qitem-10-SRV-POSA",
+            "code": "SRV-POSA",
+            "description": "Posa in opera certificata sistema anticaduta con ripristino impermeabilizzazione",
+            "category": "Manodopera & Servizi",
+            "unit": "gg-sq",
+            "quantity": 1,
+            "unitPrice": 680,
+            "source": "auto"
+          },
+          {
+            "id": "qitem-11-SRV-COLL",
+            "code": "SRV-COLL",
+            "description": "Prove di serraggio dinamometrico, collaudo finale e Dichiarazione Corretta Posa",
+            "category": "Manodopera & Servizi",
+            "unit": "a corpo",
+            "quantity": 1,
+            "unitPrice": 280,
+            "source": "auto"
+          }
+        ],
+        "notes": "Compreso ripristino tegole in colmo e rilascio fascicolo completo ETC + Corretta Posa."
+      },
+      "documents": {
+        "quoteIssued": true,
+        "etcIssued": true,
+        "correctInstallationIssued": true,
+        "maintenanceRegistryActive": true,
+        "installerCompany": "Sicurezza Coperture Nord S.r.l.",
+        "installerLead": "P.I. Lorenzo Trentini",
+        "designerName": "Ing. Chiara De Luca",
+        "designerQualification": "Ordine Ingegneri BZ n. 1842",
+        "installationDate": "2026-11-16",
+        "tighteningTorqueNm": 35,
+        "pullTestKn": 6,
+        "rescueProcedureNotes": "Accesso mediante scala portatile vincolata su lato Ovest (ancoraggio A-01). In caso di arresto caduta, recupero assistito tramite paranco da 112/Vigili del Fuoco entro 15 minuti."
+      },
+      "inspections": [
+        {
+          "id": "insp-1",
+          "date": "2026-11-18",
+          "inspector": "Ing. Chiara De Luca",
+          "type": "Collaudo Iniziale",
+          "outcome": "Conforme",
+          "cableTensionOk": true,
+          "fastenersTorqueOk": true,
+          "absorberIntactOk": true,
+          "signagePresentOk": true,
+          "notes": "Tensionamento SPEAREVO verificato (testimone verde in posizione), serraggio viti HBS 35 Nm."
+        }
+      ],
+      "attachments": [
+        {
+          "id": "att-1",
+          "name": "Rilievo_Carpentieria_Legno_GL24h.pdf",
+          "category": "Planimetria / Rilievo",
+          "uploadedAt": "2026-10-09",
+          "sizeLabel": "1.4 MB"
+        },
+        {
+          "id": "att-2",
+          "name": "Certificato_Viti_Rothoblaas_ETA.pdf",
+          "category": "Certificato Materiali",
+          "uploadedAt": "2026-11-16",
+          "sizeLabel": "820 KB"
+        }
+      ]
+    },
+    {
+      "id": "job-2",
+      "code": "COM-2026-019",
+      "clientId": "cli-2",
+      "title": "Condominio Parco Nord — Linea Perimetrale Padiglione",
+      "siteAddress": "Viale Fulvio Testi 112",
+      "siteCity": "Milano (MI)",
+      "status": "Preventivato",
+      "substrate": "Calcestruzzo",
+      "insulationThicknessMm": 180,
+      "roofCover": "Tegole / Coppi",
+      "dueDate": "2026-12-22",
+      "nextInspectionDate": "2027-12-22",
+      "createdAt": "2026-11-12",
+      "roofProject": {
+        "preset": "padiglione",
+        "width": 14,
+        "depth": 12,
+        "eaveHeight": 9.2,
+        "pitchDeg": 18,
+        "ridgeDirection": "x",
+        "polygon": [
+          {
+            "x": -7,
+            "z": -6
+          },
+          {
+            "x": 7,
+            "z": -6
+          },
+          {
+            "x": 7,
+            "z": 6
+          },
+          {
+            "x": -7,
+            "z": 6
+          }
+        ],
+        "accessPoint": {
+          "x": -2.4,
+          "z": 2.2
+        },
+        "lifelines": [
+          {
+            "id": "ll-2",
+            "name": "LV-01 Circuito Perimetrale Colmo",
+            "series": "PATROL",
+            "supportCode": "TOWER500",
+            "absorberMode": "double",
+            "maxUsers": 2,
+            "maxSpanMeters": 12,
+            "points": [
+              {
+                "x": -4.2,
+                "z": -2.8
+              },
+              {
+                "x": 4.2,
+                "z": -2.8
+              },
+              {
+                "x": 4.2,
+                "z": 2.8
+              },
+              {
+                "x": -4.2,
+                "z": 2.8
+              }
+            ]
+          }
+        ],
+        "anchors": [
+          {
+            "id": "anc-21",
+            "label": "A-01",
+            "productCode": "AOS01",
+            "x": -2.4,
+            "z": 1.6,
+            "purpose": "Accesso"
+          },
+          {
+            "id": "anc-22",
+            "label": "A-02",
+            "productCode": "LOOP",
+            "x": -5.4,
+            "z": 4.2,
+            "purpose": "Antipendolo"
+          },
+          {
+            "id": "anc-23",
+            "label": "A-03",
+            "productCode": "LOOP",
+            "x": 5.4,
+            "z": 4.2,
+            "purpose": "Antipendolo"
+          }
+        ],
+        "notes": "Solaio in laterocemento armato; piastre di ripartizione KRAKEN sotto listelli."
+      },
+      "quote": {
+        "quoteNumber": "PRV-2026-053",
+        "date": "2026-11-15",
+        "validUntil": "2026-12-30",
+        "status": "Inviato",
+        "discountPct": 0,
+        "vatPct": 10,
+        "items": [
+          {
+            "id": "qitem-1-CABLE8",
+            "code": "CABLE8",
+            "description": "CABLE Ø8 — Fune Inox AISI 316 (7x7 / 7x19)",
+            "category": "Materiale Rothoblaas",
+            "unit": "m",
+            "quantity": 25,
+            "unitPrice": 9.8,
+            "source": "auto"
+          },
+          {
+            "id": "qitem-2-SPEAREVO",
+            "code": "SPEAREVO",
+            "description": "SPEAREVO — Assorbitore e Tensionatore a Molla",
+            "category": "Materiale Rothoblaas",
+            "unit": "pz",
+            "quantity": 2,
+            "unitPrice": 248,
+            "source": "auto"
+          },
+          {
+            "id": "qitem-3-PASANG",
+            "code": "PASANG",
+            "description": "PASANG — Deviazione Angolare Passante 90°",
+            "category": "Materiale Rothoblaas",
+            "unit": "pz",
+            "quantity": 2,
+            "unitPrice": 92,
+            "source": "auto"
+          },
+          {
+            "id": "qitem-4-TOWER500",
+            "code": "TOWER500",
+            "description": "TOWER 500 — Paletto Strutturale H 500 mm",
+            "category": "Materiale Rothoblaas",
+            "unit": "pz",
+            "quantity": 5,
+            "unitPrice": 129,
+            "source": "auto"
+          },
+          {
+            "id": "qitem-5-SLIDE2",
+            "code": "SLIDE2",
+            "description": "SLIDE 2 — Navetta Scorrevole Aprifila Inox",
+            "category": "Materiale Rothoblaas",
+            "unit": "pz",
+            "quantity": 2,
+            "unitPrice": 138,
+            "source": "auto"
+          },
+          {
+            "id": "qitem-6-AOS01",
+            "code": "AOS01",
+            "description": "AOS01 — Golfare Girevole 360° Universale",
+            "category": "Materiale Rothoblaas",
+            "unit": "pz",
+            "quantity": 1,
+            "unitPrice": 46,
+            "source": "auto"
+          },
+          {
+            "id": "qitem-7-LOOP",
+            "code": "LOOP",
+            "description": "LOOP — Punto di Ancoraggio Flessibile Sottotegola",
+            "category": "Materiale Rothoblaas",
+            "unit": "pz",
+            "quantity": 2,
+            "unitPrice": 44,
+            "source": "auto"
+          },
+          {
+            "id": "qitem-8-KIT_CHIMICO_CLS",
+            "code": "KIT_CHIMICO_CLS",
+            "description": "KIT ANCORANTE CHIMICO + BARRE M12 INOX (4 pz)",
+            "category": "Fissaggi & Tenuta",
+            "unit": "kit",
+            "quantity": 8,
+            "unitPrice": 29,
+            "source": "auto"
+          },
+          {
+            "id": "qitem-9-KRAKEN",
+            "code": "KRAKEN",
+            "description": "KRAKEN — Piastra Universale Laterocemento",
+            "category": "Fissaggi & Tenuta",
+            "unit": "pz",
+            "quantity": 3,
+            "unitPrice": 38,
+            "source": "auto"
+          },
+          {
+            "id": "qitem-10-CARTELLO_UNI",
+            "code": "CARTELLO_UNI",
+            "description": "CARTELLO IDENTIFICATIVO IMPIANTO (UNI 11578)",
+            "category": "Materiale Rothoblaas",
+            "unit": "pz",
+            "quantity": 1,
+            "unitPrice": 32,
+            "source": "auto"
+          },
+          {
+            "id": "qitem-11-SRV-ETC",
+            "code": "SRV-ETC",
+            "description": "Progettazione Esecutiva, Relazione di Calcolo ed Elaborato Tecnico Copertura (ETC)",
+            "category": "Manodopera & Servizi",
+            "unit": "a corpo",
+            "quantity": 1,
+            "unitPrice": 450,
+            "source": "auto"
+          },
+          {
+            "id": "qitem-12-SRV-POSA",
+            "code": "SRV-POSA",
+            "description": "Posa in opera certificata sistema anticaduta con ripristino impermeabilizzazione",
+            "category": "Manodopera & Servizi",
+            "unit": "gg-sq",
+            "quantity": 2,
+            "unitPrice": 680,
+            "source": "auto"
+          },
+          {
+            "id": "qitem-13-SRV-COLL",
+            "code": "SRV-COLL",
+            "description": "Prove di serraggio dinamometrico, collaudo finale e Dichiarazione Corretta Posa",
+            "category": "Manodopera & Servizi",
+            "unit": "a corpo",
+            "quantity": 1,
+            "unitPrice": 280,
+            "source": "auto"
+          }
+        ],
+        "notes": "Intervento soggetto ad aliquota IVA agevolata 10% su manutenzione straordinaria condominiale."
+      },
+      "documents": {
+        "quoteIssued": true,
+        "etcIssued": true,
+        "correctInstallationIssued": false,
+        "maintenanceRegistryActive": false,
+        "installerCompany": "Sicurezza Coperture Nord S.r.l.",
+        "installerLead": "P.I. Lorenzo Trentini",
+        "designerName": "Ing. Chiara De Luca",
+        "designerQualification": "Ordine Ingegneri MI n. A29104",
+        "installationDate": "",
+        "tighteningTorqueNm": 40,
+        "pullTestKn": 6,
+        "rescueProcedureNotes": "Sbarco da botola interna condominiale con aggancio preventivo su punto A-01 (AOS01). Uso obbligatorio di cordino regolabile in trattenuta sui 4 lati del padiglione."
+      },
+      "inspections": [],
+      "attachments": [
+        {
+          "id": "att-21",
+          "name": "Foto_Botola_Accesso_ScalaB.jpg",
+          "category": "Foto Sopralluogo",
+          "uploadedAt": "2026-11-12",
+          "sizeLabel": "2.1 MB"
+        }
+      ]
+    },
+    {
+      "id": "job-3",
+      "code": "COM-2026-022",
+      "clientId": "cli-3",
+      "title": "Polo Logistico Interporto — Doppio Impianto SHIELD + PATROL",
+      "siteAddress": "Via dell’Interporto 7",
+      "siteCity": "Verona (VR)",
+      "status": "In Installazione",
+      "substrate": "Lamiera Grecata",
+      "insulationThicknessMm": 100,
+      "roofCover": "Lamiera Grecata",
+      "dueDate": "2026-12-14",
+      "nextInspectionDate": "2027-12-14",
+      "createdAt": "2026-11-21",
+      "roofProject": {
+        "preset": "capannone",
+        "width": 24,
+        "depth": 14,
+        "eaveHeight": 8.5,
+        "pitchDeg": 8,
+        "ridgeDirection": "x",
+        "polygon": [
+          {
+            "x": -12,
+            "z": -7
+          },
+          {
+            "x": 12,
+            "z": -7
+          },
+          {
+            "x": 12,
+            "z": 7
+          },
+          {
+            "x": -12,
+            "z": 7
+          }
+        ],
+        "accessPoint": {
+          "x": -10.5,
+          "z": -5.5
+        },
+        "lifelines": [
+          {
+            "id": "ll-3a",
+            "name": "LV-01 Falda Sud (Manutenzione FV)",
+            "series": "PATROL",
+            "supportCode": "SHIELD",
+            "absorberMode": "double",
+            "maxUsers": 3,
+            "maxSpanMeters": 12,
+            "points": [
+              {
+                "x": -10.5,
+                "z": 3.4
+              },
+              {
+                "x": 10.5,
+                "z": 3.4
+              }
+            ]
+          },
+          {
+            "id": "ll-3b",
+            "name": "LV-02 Falda Nord",
+            "series": "PATROL",
+            "supportCode": "SHIELD",
+            "absorberMode": "double",
+            "maxUsers": 2,
+            "maxSpanMeters": 12,
+            "points": [
+              {
+                "x": -10.5,
+                "z": -3.4
+              },
+              {
+                "x": 10.5,
+                "z": -3.4
+              }
+            ]
+          }
+        ],
+        "anchors": [
+          {
+            "id": "anc-31",
+            "label": "A-01",
+            "productCode": "AOS01",
+            "x": -10.5,
+            "z": -4.8,
+            "purpose": "Accesso"
+          }
+        ],
+        "notes": "Lamiera grecata spessore 0.8 mm passo greca 250 mm. Fissaggio SHIELD con rivetti strutturali inox."
+      },
+      "quote": {
+        "quoteNumber": "PRV-2026-058",
+        "date": "2026-11-22",
+        "validUntil": "2026-12-22",
+        "status": "Accettato",
+        "discountPct": 8,
+        "vatPct": 22,
+        "items": [
+          {
+            "id": "qitem-1-CABLE8",
+            "code": "CABLE8",
+            "description": "CABLE Ø8 — Fune Inox AISI 316 (7x7 / 7x19)",
+            "category": "Materiale Rothoblaas",
+            "unit": "m",
+            "quantity": 48,
+            "unitPrice": 9.8,
+            "source": "auto"
+          },
+          {
+            "id": "qitem-2-SPEAREVO",
+            "code": "SPEAREVO",
+            "description": "SPEAREVO — Assorbitore e Tensionatore a Molla",
+            "category": "Materiale Rothoblaas",
+            "unit": "pz",
+            "quantity": 4,
+            "unitPrice": 248,
+            "source": "auto"
+          },
+          {
+            "id": "qitem-3-PASINT",
+            "code": "PASINT",
+            "description": "PASINT — Supporto Intermedio Passante",
+            "category": "Materiale Rothoblaas",
+            "unit": "pz",
+            "quantity": 2,
+            "unitPrice": 54,
+            "source": "auto"
+          },
+          {
+            "id": "qitem-4-SHIELD",
+            "code": "SHIELD",
+            "description": "SHIELD — Supporto per Lamiera Grecata (Estremità/Angolo)",
+            "category": "Materiale Rothoblaas",
+            "unit": "pz",
+            "quantity": 5,
+            "unitPrice": 134,
+            "source": "auto"
+          },
+          {
+            "id": "qitem-5-SHIELD2",
+            "code": "SHIELD2",
+            "description": "SHIELD 2 — Supporto Intermedio Lamiera Grecata",
+            "category": "Materiale Rothoblaas",
+            "unit": "pz",
+            "quantity": 2,
+            "unitPrice": 112,
+            "source": "auto"
+          },
+          {
+            "id": "qitem-6-SLIDE2",
+            "code": "SLIDE2",
+            "description": "SLIDE 2 — Navetta Scorrevole Aprifila Inox",
+            "category": "Materiale Rothoblaas",
+            "unit": "pz",
+            "quantity": 5,
+            "unitPrice": 138,
+            "source": "auto"
+          },
+          {
+            "id": "qitem-7-AOS01",
+            "code": "AOS01",
+            "description": "AOS01 — Golfare Girevole 360° Universale",
+            "category": "Materiale Rothoblaas",
+            "unit": "pz",
+            "quantity": 1,
+            "unitPrice": 46,
+            "source": "auto"
+          },
+          {
+            "id": "qitem-8-KIT_RIVETTI_SHIELD",
+            "code": "KIT_RIVETTI_SHIELD",
+            "description": "KIT RIVETTI STRUTTURALI INOX + GUARNIZIONI (16 pz)",
+            "category": "Fissaggi & Tenuta",
+            "unit": "kit",
+            "quantity": 8,
+            "unitPrice": 22,
+            "source": "auto"
+          },
+          {
+            "id": "qitem-9-CARTELLO_UNI",
+            "code": "CARTELLO_UNI",
+            "description": "CARTELLO IDENTIFICATIVO IMPIANTO (UNI 11578)",
+            "category": "Materiale Rothoblaas",
+            "unit": "pz",
+            "quantity": 1,
+            "unitPrice": 32,
+            "source": "auto"
+          },
+          {
+            "id": "qitem-10-SRV-ETC",
+            "code": "SRV-ETC",
+            "description": "Progettazione Esecutiva, Relazione di Calcolo ed Elaborato Tecnico Copertura (ETC)",
+            "category": "Manodopera & Servizi",
+            "unit": "a corpo",
+            "quantity": 1,
+            "unitPrice": 450,
+            "source": "auto"
+          },
+          {
+            "id": "qitem-11-SRV-POSA",
+            "code": "SRV-POSA",
+            "description": "Posa in opera certificata sistema anticaduta con ripristino impermeabilizzazione",
+            "category": "Manodopera & Servizi",
+            "unit": "gg-sq",
+            "quantity": 2,
+            "unitPrice": 680,
+            "source": "auto"
+          },
+          {
+            "id": "qitem-12-SRV-COLL",
+            "code": "SRV-COLL",
+            "description": "Prove di serraggio dinamometrico, collaudo finale e Dichiarazione Corretta Posa",
+            "category": "Manodopera & Servizi",
+            "unit": "a corpo",
+            "quantity": 1,
+            "unitPrice": 280,
+            "source": "auto"
+          }
+        ],
+        "notes": "Posa coordinata con squadra installazione impianto fotovoltaico da 180 kWp."
+      },
+      "documents": {
+        "quoteIssued": true,
+        "etcIssued": true,
+        "correctInstallationIssued": false,
+        "maintenanceRegistryActive": false,
+        "installerCompany": "Sicurezza Coperture Nord S.r.l.",
+        "installerLead": "P.I. Lorenzo Trentini",
+        "designerName": "Ing. Chiara De Luca",
+        "designerQualification": "Ordine Ingegneri VR n. 4120",
+        "installationDate": "2026-12-10",
+        "tighteningTorqueNm": 30,
+        "pullTestKn": 5.5,
+        "rescueProcedureNotes": "Accesso da scala esterna alla marinara dotata di linea verticale; aggancio immediato su AOS01 di sbarco prima di impegnare LV-01 o LV-02."
+      },
+      "inspections": [],
+      "attachments": []
+    }
+  ],
+  "catalog": [
+    {
+      "code": "SPEAREVO",
+      "name": "SPEAREVO — Assorbitore e Tensionatore a Molla",
+      "family": "Linee Vita Orizzontali",
+      "normative": "EN 795:2012 Tipo C · UNI 11578:2015 · CEN/TS 16415",
+      "substrates": [
+        "Legno",
+        "Calcestruzzo",
+        "Acciaio",
+        "Lamiera Grecata"
+      ],
+      "unit": "pz",
+      "unitPrice": 248,
+      "maxSpanM": 15,
+      "material": "Acciaio Inox AISI 304 / Molla tarata",
+      "description": "Elemento terminale combinato assorbitore di energia e tensionatore con compensazione termica automatica per linea vita PATROL.",
+      "specs": "Interassi fino a 15 m · Riduzione carico ai terminali · Fino a 4 operatori"
+    },
+    {
+      "code": "SPEAR2",
+      "name": "SPEAR 2 — Kit Coppia Tenditori con Assorbitore",
+      "family": "Linee Vita Orizzontali",
+      "normative": "EN 795:2012 Tipo C · UNI 11578:2015",
+      "substrates": [
+        "Legno",
+        "Calcestruzzo",
+        "Acciaio",
+        "Lamiera Grecata"
+      ],
+      "unit": "kit",
+      "unitPrice": 390,
+      "maxSpanM": 15,
+      "material": "Acciaio Inox AISI 304",
+      "description": "Set coppia di dispositivi terminali di tensionamento e assorbimento per linee vita flessibili PATROL.",
+      "specs": "Coppia pre-calibrata per linea lineare · Senza crimpatura"
+    },
+    {
+      "code": "PATROLEND",
+      "name": "PATROLEND — Terminale Fisso di Estremità",
+      "family": "Linee Vita Orizzontali",
+      "normative": "EN 795:2012 Tipo C · UNI 11578:2015",
+      "substrates": [
+        "Legno",
+        "Calcestruzzo",
+        "Acciaio",
+        "Lamiera Grecata"
+      ],
+      "unit": "pz",
+      "unitPrice": 68.5,
+      "material": "Acciaio Inox AISI 304",
+      "description": "Elemento terminale di estremità senza crimpatura con morsetto meccanico a serraggio controllato per fune Ø8 mm.",
+      "specs": "Bloccaggio meccanico rapido · Riutilizzabile dopo ispezione"
+    },
+    {
+      "code": "PATROLENDA4",
+      "name": "PATROLENDA4 — Terminale di Estremità AISI 316",
+      "family": "Linee Vita Orizzontali",
+      "normative": "EN 795:2012 Tipo C · UNI 11578:2015",
+      "substrates": [
+        "Legno",
+        "Calcestruzzo",
+        "Acciaio",
+        "Lamiera Grecata"
+      ],
+      "unit": "pz",
+      "unitPrice": 86,
+      "material": "Acciaio Inox AISI 316 (A4)",
+      "description": "Terminale di estremità ad alta resistenza alla corrosione per ambienti marini o industriali aggressivi.",
+      "specs": "AISI 316 anticorrosione · Fune Ø8 mm"
+    },
+    {
+      "code": "PASINT",
+      "name": "PASINT — Supporto Intermedio Passante",
+      "family": "Linee Vita Orizzontali",
+      "normative": "EN 795:2012 Tipo C · UNI 11578:2015",
+      "substrates": [
+        "Legno",
+        "Calcestruzzo",
+        "Acciaio",
+        "Lamiera Grecata"
+      ],
+      "unit": "pz",
+      "unitPrice": 54,
+      "maxSpanM": 15,
+      "material": "Acciaio Inox AISI 304",
+      "description": "Elemento intermedio guidafune per il passaggio continuo e fluido della navetta senza sgancio dell’operatore.",
+      "specs": "Passaggio automatico con SLIDE2 · Compatibile TOWER e SHIELD"
+    },
+    {
+      "code": "PASANG",
+      "name": "PASANG — Deviazione Angolare Passante 90°",
+      "family": "Linee Vita Orizzontali",
+      "normative": "EN 795:2012 Tipo C · UNI 11578:2015",
+      "substrates": [
+        "Legno",
+        "Calcestruzzo",
+        "Acciaio",
+        "Lamiera Grecata"
+      ],
+      "unit": "pz",
+      "unitPrice": 92,
+      "material": "Acciaio Inox AISI 304",
+      "description": "Elemento curvo per cambi di direzione su coperture articolate, compluvi e perimetri multipiano.",
+      "specs": "Angoli da 15° a 90° · Continuità di scorrimento navetta"
+    },
+    {
+      "code": "CABLE8",
+      "name": "CABLE Ø8 — Fune Inox AISI 316 (7x7 / 7x19)",
+      "family": "Linee Vita Orizzontali",
+      "normative": "EN 795:2012 Tipo C · UNI 11578:2015",
+      "substrates": [
+        "Legno",
+        "Calcestruzzo",
+        "Acciaio",
+        "Lamiera Grecata"
+      ],
+      "unit": "m",
+      "unitPrice": 9.8,
+      "material": "Acciaio Inox AISI 316 Ø8 mm",
+      "description": "Fune metallica ad alta resistenza alla trazione e agli agenti atmosferici per sistema modulare PATROL.",
+      "specs": "Carico di rottura > 38 kN · Taglio su misura in cantiere"
+    },
+    {
+      "code": "SLIDE2",
+      "name": "SLIDE 2 — Navetta Scorrevole Aprifila Inox",
+      "family": "Linee Vita Orizzontali",
+      "normative": "EN 795:2012 Tipo C · CEN/TS 16415",
+      "substrates": [
+        "Legno",
+        "Calcestruzzo",
+        "Acciaio",
+        "Lamiera Grecata"
+      ],
+      "unit": "pz",
+      "unitPrice": 138,
+      "material": "Acciaio Inox AISI 316",
+      "description": "Dispositivo scorrevole apribile in qualsiasi punto della fune, dotato di moschettone integrato e passaggio continuo su PASINT/PASANG.",
+      "specs": "Aggancio rapido su linea tesa · 1 operatore per navetta"
+    },
+    {
+      "code": "OHSLIDE",
+      "name": "OHSLIDE — Navetta Sopratesta Sottopiano",
+      "family": "Linee Vita Orizzontali",
+      "normative": "EN 795:2012 Tipo C",
+      "substrates": [
+        "Calcestruzzo",
+        "Acciaio"
+      ],
+      "unit": "pz",
+      "unitPrice": 164,
+      "material": "Acciaio Inox / Bronzina autolubrificante",
+      "description": "Carrello scorrevole a basso attrito progettato per installazioni sopratesta sotto capriate o pensiline industriali.",
+      "specs": "Cuscinetti ad alta scorrevolezza · Utilizzo overhead"
+    },
+    {
+      "code": "TOWER300",
+      "name": "TOWER 300 — Paletto Strutturale H 300 mm",
+      "family": "Supporti Strutturali",
+      "normative": "EN 795:2012 Tipo A/C · UNI 11578:2015",
+      "substrates": [
+        "Legno",
+        "Calcestruzzo",
+        "Acciaio"
+      ],
+      "unit": "pz",
+      "unitPrice": 108,
+      "heightMm": 300,
+      "material": "Acciaio Zincato a caldo S235JR",
+      "description": "Supporto a torretta compatto per coperture con pacchetto isolante ridotto o fissaggio diretto su trave/soletta.",
+      "specs": "Piastra base 200x200 mm · Testa universale PATROL / AOS01"
+    },
+    {
+      "code": "TOWER400",
+      "name": "TOWER 400 — Paletto Strutturale H 400 mm",
+      "family": "Supporti Strutturali",
+      "normative": "EN 795:2012 Tipo A/C · UNI 11578:2015",
+      "substrates": [
+        "Legno",
+        "Calcestruzzo",
+        "Acciaio"
+      ],
+      "unit": "pz",
+      "unitPrice": 118,
+      "heightMm": 400,
+      "material": "Acciaio Zincato a caldo S235JR",
+      "description": "Supporto a torretta standard per coperture coibentate fino a 160 mm di isolamento su legno, CLS o acciaio.",
+      "specs": "Piastra 200x200 mm · Deformabilità controllata in caduta"
+    },
+    {
+      "code": "TOWER500",
+      "name": "TOWER 500 — Paletto Strutturale H 500 mm",
+      "family": "Supporti Strutturali",
+      "normative": "EN 795:2012 Tipo A/C · UNI 11578:2015",
+      "substrates": [
+        "Legno",
+        "Calcestruzzo",
+        "Acciaio"
+      ],
+      "unit": "pz",
+      "unitPrice": 129,
+      "heightMm": 500,
+      "material": "Acciaio Zincato a caldo S235JR",
+      "description": "Supporto a torretta per pacchetti di copertura ad alto spessore (isolante 160–240 mm + ventilazione).",
+      "specs": "Piastra rinforzata · Compatibile guaina bituminosa e MANICA POST"
+    },
+    {
+      "code": "TOWER600",
+      "name": "TOWER 600 — Paletto Strutturale H 600 mm",
+      "family": "Supporti Strutturali",
+      "normative": "EN 795:2012 Tipo A/C · UNI 11578:2015",
+      "substrates": [
+        "Legno",
+        "Calcestruzzo",
+        "Acciaio"
+      ],
+      "unit": "pz",
+      "unitPrice": 142,
+      "heightMm": 600,
+      "material": "Acciaio Zincato a caldo S235JR",
+      "description": "Torretta alta per tetti ad elevato isolamento termico o manti con listellatura profonda.",
+      "specs": "Altezza 600 mm · Fissaggio con barre filettate o viti strutturali"
+    },
+    {
+      "code": "TOWER800",
+      "name": "TOWER 800 — Paletto Strutturale H 800 mm",
+      "family": "Supporti Strutturali",
+      "normative": "EN 795:2012 Tipo A/C · UNI 11578:2015",
+      "substrates": [
+        "Legno",
+        "Calcestruzzo",
+        "Acciaio"
+      ],
+      "unit": "pz",
+      "unitPrice": 178,
+      "heightMm": 800,
+      "material": "Acciaio Zincato a caldo S235JR",
+      "description": "Supporto extra-alto per tetti piani con ghiaia/giardino pensile o spessori isolanti superiori a 300 mm.",
+      "specs": "Altezza 800 mm · Base maggiorata ad alta rigidezza"
+    },
+    {
+      "code": "TOWERA2_400",
+      "name": "TOWER A2 400 — Paletto Inox AISI 304 H 400 mm",
+      "family": "Supporti Strutturali",
+      "normative": "EN 795:2012 Tipo A/C · UNI 11578:2015",
+      "substrates": [
+        "Legno",
+        "Calcestruzzo",
+        "Acciaio"
+      ],
+      "unit": "pz",
+      "unitPrice": 196,
+      "heightMm": 400,
+      "material": "Acciaio Inox AISI 304",
+      "description": "Versione completamente in acciaio inossidabile per copertura esposta in zone costiere o chimicamente aggressive.",
+      "specs": "Inox AISI 304 · Zero ossidazione"
+    },
+    {
+      "code": "SHIELD",
+      "name": "SHIELD — Supporto per Lamiera Grecata (Estremità/Angolo)",
+      "family": "Supporti Strutturali",
+      "normative": "EN 795:2012 Tipo A/C · UNI 11578:2015",
+      "substrates": [
+        "Lamiera Grecata"
+      ],
+      "unit": "pz",
+      "unitPrice": 134,
+      "heightMm": 165,
+      "material": "Acciaio Inox AISI 304 + Guarnizioni EPDM",
+      "description": "Supporto a piastra singola per fissaggio diretto su greche di lamiera o pannello sandwich senza forare la sottostruttura.",
+      "specs": "Passo greche regolabile · Tenuta all’acqua certificata EPDM"
+    },
+    {
+      "code": "SHIELD2",
+      "name": "SHIELD 2 — Supporto Intermedio Lamiera Grecata",
+      "family": "Supporti Strutturali",
+      "normative": "EN 795:2012 Tipo C · UNI 11578:2015",
+      "substrates": [
+        "Lamiera Grecata"
+      ],
+      "unit": "pz",
+      "unitPrice": 112,
+      "heightMm": 150,
+      "material": "Acciaio Inox AISI 304 + Guarnizioni EPDM",
+      "description": "Supporto compatto ad assorbimento controllato per campate intermedie su copertura metallica grecata e sandwich.",
+      "specs": "Montaggio rapido con rivetti strutturali inox · Impermeabile"
+    },
+    {
+      "code": "AOS01",
+      "name": "AOS01 — Golfare Girevole 360° Universale",
+      "family": "Ancoraggi Singoli",
+      "normative": "EN 795:2012 Tipo A · UNI 11578:2015",
+      "substrates": [
+        "Legno",
+        "Calcestruzzo",
+        "Acciaio",
+        "Lamiera Grecata"
+      ],
+      "unit": "pz",
+      "unitPrice": 46,
+      "material": "Acciaio Inox AISI 316 / Forgiato",
+      "description": "Punto di ancoraggio singolo dotato di occhiello girevole a 360° che evita l’attorcigliamento dei cordini DPI.",
+      "specs": "Abbinabile a TOWER, SHIELD o piastra diretta · 1–2 operatori"
+    },
+    {
+      "code": "AOS02",
+      "name": "AOS02 — Punto di Ancoraggio Fisso M12 Inox",
+      "family": "Ancoraggi Singoli",
+      "normative": "EN 795:2012 Tipo A · UNI 11578:2015",
+      "substrates": [
+        "Calcestruzzo",
+        "Acciaio"
+      ],
+      "unit": "pz",
+      "unitPrice": 34,
+      "material": "Acciaio Inox AISI 316",
+      "description": "Golfare strutturale fisso per pareti, solette in calcestruzzo o carpenteria metallica.",
+      "specs": "Filetto M12 · Ingombro ridotto"
+    },
+    {
+      "code": "HOOKEVO",
+      "name": "HOOK EVO — Ancoraggio Sottotegola per Tetti Inclinati",
+      "family": "Ancoraggi Singoli",
+      "normative": "EN 795:2012 Tipo A · UNI 11578:2015",
+      "substrates": [
+        "Legno",
+        "Calcestruzzo"
+      ],
+      "unit": "pz",
+      "unitPrice": 52,
+      "heightMm": 100,
+      "material": "Acciaio Inox AISI 304 verniciato testa di moro/rosso",
+      "description": "Gancio di sicurezza sottotegola a basso impatto estetico, specifico per coperture in coppi e tegole su travi in legno o laterocemento.",
+      "specs": "Disponibile altezze 20–140 mm · Ideale antipendolo su falda"
+    },
+    {
+      "code": "LOOP",
+      "name": "LOOP — Punto di Ancoraggio Flessibile Sottotegola",
+      "family": "Ancoraggi Singoli",
+      "normative": "EN 795:2012 Tipo A · UNI 11578:2015",
+      "substrates": [
+        "Legno",
+        "Calcestruzzo"
+      ],
+      "unit": "pz",
+      "unitPrice": 44,
+      "material": "Fune Inox AISI 316 + Piastra acciaio inox",
+      "description": "Ancoraggio puntuale a fune flessibile pressoché invisibile sotto il manto di copertura, ottimo per centri storici e vincoli paesaggistici.",
+      "specs": "Zero sporgenza rigida · Posa su travetto o soletta"
+    },
+    {
+      "code": "LOOPXL",
+      "name": "LOOP XL — Ancoraggio Flessibile Sottotegola Lungo",
+      "family": "Ancoraggi Singoli",
+      "normative": "EN 795:2012 Tipo A · UNI 11578:2015",
+      "substrates": [
+        "Legno",
+        "Calcestruzzo"
+      ],
+      "unit": "pz",
+      "unitPrice": 51,
+      "material": "Fune Inox AISI 316 + Piastra acciaio inox",
+      "description": "Versione maggiorata per pacchetti isolanti e listellature profonde con sormonto agevolato del coppo.",
+      "specs": "Lunghezza fune estesa · Compatibile KRAKEN"
+    },
+    {
+      "code": "VERTIGRIP_KIT",
+      "name": "VERTIGRIP — Linea Vita Verticale Flessibile per Scale",
+      "family": "Linee Verticali",
+      "normative": "EN 353-1:2014+A1:2017",
+      "substrates": [
+        "Acciaio",
+        "Calcestruzzo"
+      ],
+      "unit": "kit",
+      "unitPrice": 485,
+      "material": "Acciaio Inox AISI 316",
+      "description": "Sistema verticale completo di staffa superiore con assorbitore, tenditore inferiore e guida fune per scale fisse alla marinara.",
+      "specs": "Fune Ø8 mm · Staffaggio su pioli scala o montante"
+    },
+    {
+      "code": "VERTSLIDE",
+      "name": "VERTSLIDE — Dispositivo Anticaduta Guidato Verticale",
+      "family": "Linee Verticali",
+      "normative": "EN 353-1:2014+A1:2017",
+      "substrates": [
+        "Acciaio",
+        "Calcestruzzo"
+      ],
+      "unit": "pz",
+      "unitPrice": 175,
+      "material": "Acciaio Inox / Lega leggera anodizzata",
+      "description": "Navetta anticaduta guidata per linea verticale VERTIGRIP con bloccaggio istantaneo e sistema anti-inversione.",
+      "specs": "Include dissipatore tessile e moschettone"
+    },
+    {
+      "code": "KRAKEN",
+      "name": "KRAKEN — Piastra Universale Laterocemento",
+      "family": "Accessori & Tenuta",
+      "normative": "UNI 11578:2015",
+      "substrates": [
+        "Calcestruzzo"
+      ],
+      "unit": "pz",
+      "unitPrice": 38,
+      "material": "Acciaio Zincato strutturale",
+      "description": "Piastra di ripartizione multi-foro per ancoraggio su solai in laterocemento o travetti precompressi.",
+      "specs": "Abbinabile a HOOK EVO, LOOP e TOWER"
+    },
+    {
+      "code": "MULTIPLATE",
+      "name": "MULTIPLATE — Contropiastra Ripartizione Legno/X-LAM",
+      "family": "Accessori & Tenuta",
+      "normative": "EN 795:2012",
+      "substrates": [
+        "Legno"
+      ],
+      "unit": "pz",
+      "unitPrice": 32,
+      "material": "Acciaio Zincato S235JR",
+      "description": "Contropiastra inferiore o superiore per distribuzione carichi su perlinati, travetti e pannelli X-LAM.",
+      "specs": "Foratura multipla per viti HBS / VGZ"
+    },
+    {
+      "code": "MANICAPOST",
+      "name": "MANICA POST — Manicotto Impermeabilizzante EPDM/Bitume",
+      "family": "Accessori & Tenuta",
+      "normative": "Tenuta Idrica Coperture Piane",
+      "substrates": [
+        "Legno",
+        "Calcestruzzo",
+        "Acciaio"
+      ],
+      "unit": "pz",
+      "unitPrice": 28,
+      "material": "EPDM ad alta elasticità + Flangia bituminosa/TPO",
+      "description": "Manicotto sigillante preformato per garantire la continuità dello strato impermeabile attorno ai paletti TOWER.",
+      "specs": "Diametro adattabile Ø60–110 mm · Fascetta inox inclusa"
+    },
+    {
+      "code": "SPEVOBAR",
+      "name": "SPEVOBAR — Kit Fissaggio Terminale M12x200 + Viti",
+      "family": "Accessori & Tenuta",
+      "normative": "EN 795",
+      "substrates": [
+        "Legno",
+        "Calcestruzzo",
+        "Acciaio"
+      ],
+      "unit": "kit",
+      "unitPrice": 24,
+      "material": "Acciaio Inox A2 / Classe 8.8",
+      "description": "Kit completo di bullone passante M12x200, piastrina di blocco e viteria strutturale per montaggio pali e terminali.",
+      "specs": "1 kit per supporto TOWER o fissaggio legno/CLS"
+    },
+    {
+      "code": "KIT_VITI_LEGNO",
+      "name": "KIT VITI STRUTTURALI HBS/VGZ — Fissaggio su Legno (8 pz)",
+      "family": "Accessori & Tenuta",
+      "normative": "ETA-11/0030",
+      "substrates": [
+        "Legno"
+      ],
+      "unit": "kit",
+      "unitPrice": 19.5,
+      "material": "Acciaio al carbonio zincato",
+      "description": "Set 8 viti strutturali Ø8/Ø10 mm certificate ETA per ancoraggio piastre TOWER, HOOK EVO e LOOP su travi in legno.",
+      "specs": "8 viti per punto di ancoraggio"
+    },
+    {
+      "code": "KIT_CHIMICO_CLS",
+      "name": "KIT ANCORANTE CHIMICO + BARRE M12 INOX (4 pz)",
+      "family": "Accessori & Tenuta",
+      "normative": "ETA-16/0757",
+      "substrates": [
+        "Calcestruzzo"
+      ],
+      "unit": "kit",
+      "unitPrice": 29,
+      "material": "Resina epossidica + Barre filettate A4",
+      "description": "Set 4 barre filettate M12x160 AISI 316 con cartuccia resina vinilestere per calcestruzzo fessurato.",
+      "specs": "4 ancoraggi per piastra base TOWER"
+    },
+    {
+      "code": "KIT_RIVETTI_SHIELD",
+      "name": "KIT RIVETTI STRUTTURALI INOX + GUARNIZIONI (16 pz)",
+      "family": "Accessori & Tenuta",
+      "normative": "EN 795 / Lamiera",
+      "substrates": [
+        "Lamiera Grecata"
+      ],
+      "unit": "kit",
+      "unitPrice": 22,
+      "material": "Acciaio Inox A2 + Rondelle EPDM",
+      "description": "Kit fissaggio rapido ad alta tenuta meccanica e idraulica specifico per supporti SHIELD e SHIELD 2.",
+      "specs": "16 rivetti Ø7.7 mm a bulbo stagno"
+    },
+    {
+      "code": "CARTELLO_UNI",
+      "name": "CARTELLO IDENTIFICATIVO IMPIANTO (UNI 11578)",
+      "family": "DPI & Segnaletica",
+      "normative": "UNI 11578:2015 · D.Lgs 81/08",
+      "substrates": [
+        "Legno",
+        "Calcestruzzo",
+        "Acciaio",
+        "Lamiera Grecata"
+      ],
+      "unit": "pz",
+      "unitPrice": 32,
+      "material": "Alluminio serigrafato resistente UV",
+      "description": "Targa obbligatoria da esporre all’accesso copertura con dati installatore, numero massimo operatori, DPI richiesti e scadenza revisione.",
+      "specs": "Formato 210x297 mm · Incisione indelebile"
+    },
+    {
+      "code": "DPI_KIT_PRO",
+      "name": "KIT DPI ANTICADUTA COMPLETO (Imbrago + Cordino + Casco)",
+      "family": "DPI & Segnaletica",
+      "normative": "EN 361 · EN 358 · EN 355 · EN 397",
+      "substrates": [
+        "Legno",
+        "Calcestruzzo",
+        "Acciaio",
+        "Lamiera Grecata"
+      ],
+      "unit": "kit",
+      "unitPrice": 265,
+      "material": "Poliammide alta tenacità / Alluminio",
+      "description": "Dotazione individuale per operatore su linea vita: imbracatura dorsale/sternale, cordino doppio con assorbitore, casco e sacca stagna.",
+      "specs": "Taglia universale regolabile · Certificazione CE Cat. III"
+    }
+  ],
+  "settings": {
+    "companyName": "Sicurezza Coperture Nord S.r.l.",
+    "vatNumber": "IT03491820229",
+    "address": "Via Innsbruck 29, 38121 Trento (TN)",
+    "phone": "+39 0461 952180",
+    "email": "progetti@sicurezzacoperturenord.it",
+    "defaultInstaller": "P.I. Lorenzo Trentini",
+    "defaultDesigner": "Ing. Chiara De Luca",
+    "defaultQualification": "Ordine Ingegneri TN n. 3190"
+  }
+}
